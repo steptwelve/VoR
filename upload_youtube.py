@@ -229,6 +229,10 @@ body = {
         "description": description,
         "tags":        tags,
         "categoryId":  "22",  # People & Blogs
+        # Tell YouTube the language so auto-captions use the right model
+        # instead of guessing from the audio.
+        "defaultLanguage":      LANG,   # "en" or "es"
+        "defaultAudioLanguage": LANG,
     },
     "status": {
         "privacyStatus":           PRIVACY,
