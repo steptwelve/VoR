@@ -1,9 +1,9 @@
 {
- "advanced_links": null,
- "bluesky_followers": 86,
- "channel_views": 1692,
+ "advanced_links": false,
+ "bluesky_followers": 87,
+ "channel_views": 1750,
  "subscribers": 10,
- "taken": "2026-11-22T21:25:04+00:00",
+ "taken": "2026-11-29T22:22:40+00:00",
  "videos": {
   "-7aC2iMLsCM": {
    "likes": 0,
@@ -11,29 +11,23 @@
    "title": "Voices of Recovery \u2014 October 25, 2026",
    "views": 1
   },
-  "-OPaFGeqll4": {
-   "likes": 0,
-   "published": "2026-07-31T11:31:54Z",
-   "title": "Voces de Recuperaci\u00f3n \u2014 July 31, 2026",
-   "views": 0
-  },
   "-QmlKW1XnMk": {
    "likes": 0,
    "published": "2026-09-04T13:06:12Z",
    "title": "Voices of Recovery \u2014 September 4, 2026",
    "views": 16
   },
+  "-SvWiLzpcNw": {
+   "likes": 0,
+   "published": "2026-11-25T06:13:27Z",
+   "title": "Voices of Recovery \u2014 November 25, 2026 #Shorts",
+   "views": 2
+  },
   "-fZejnF9zAc": {
    "likes": 0,
    "published": "2026-08-26T09:38:18Z",
    "title": "Voices of Recovery \u2014 August 26, 2026",
    "views": 6
-  },
-  "-mmIbdf4q64": {
-   "likes": 0,
-   "published": "2026-07-30T11:06:44Z",
-   "title": "Voces de Recuperaci\u00f3n \u2014 July 30, 2026",
-   "views": 1
   },
   "07fzKAavXKE": {
    "likes": 0,
@@ -125,6 +119,12 @@
    "title": "Voices of Recovery \u2014 September 10, 2026",
    "views": 7
   },
+  "1resPiAfPfY": {
+   "likes": 0,
+   "published": "2026-11-29T06:11:32Z",
+   "title": "Voices of Recovery \u2014 November 29, 2026 #Shorts",
+   "views": 0
+  },
   "1wJbCg0cQgk": {
    "likes": 0,
    "published": "2026-10-13T16:42:14Z",
@@ -177,19 +177,13 @@
    "likes": 0,
    "published": "2026-11-03T15:17:44Z",
    "title": "Voices of Recovery \u2014 November 3, 2026",
-   "views": 19
+   "views": 20
   },
   "3X7J7TKmcUA": {
    "likes": 0,
    "published": "2026-09-08T13:20:06Z",
    "title": "Voces de Recuperaci\u00f3n \u2014 September 8, 2026",
    "views": 10
-  },
-  "3dtYNDmils8": {
-   "likes": 1,
-   "published": "2026-07-31T20:20:02Z",
-   "title": "Dale S on boundaries, the Three Circles, amends, and forgiveness.",
-   "views": 67
   },
   "3fgoeZ9tVAc": {
    "likes": 0,
@@ -220,6 +214,12 @@
    "published": "2026-10-26T15:52:40Z",
    "title": "Voices of Recovery \u2014 October 26, 2026 #Shorts",
    "views": 2
+  },
+  "3wWTJwedOjE": {
+   "likes": 0,
+   "published": "2026-11-26T06:22:41Z",
+   "title": "Voces de Recuperaci\u00f3n \u2014 November 26, 2026",
+   "views": 0
   },
   "4-Y16Wd3HwU": {
    "likes": 0,
@@ -280,12 +280,6 @@
    "published": "2026-11-01T14:29:46Z",
    "title": "Voces de Recuperaci\u00f3n \u2014 November 1, 2026",
    "views": 1
-  },
-  "8NcyEdUpww0": {
-   "likes": 0,
-   "published": "2026-07-30T11:03:32Z",
-   "title": "Voices of Recovery \u2014 July 30, 2026",
-   "views": 2
   },
   "8iC9Vg0kRfY": {
    "likes": 0,
@@ -383,11 +377,17 @@
    "title": "Voices of Recovery \u2014 September 19, 2026",
    "views": 7
   },
+  "Bp3Rpc_GDlg": {
+   "likes": 0,
+   "published": "2026-11-26T06:17:44Z",
+   "title": "Voices of Recovery \u2014 November 26, 2026 #Shorts",
+   "views": 0
+  },
   "CAb5kqatVQo": {
    "likes": 0,
    "published": "2026-11-22T15:26:58Z",
    "title": "Voices of Recovery \u2014 November 22, 2026",
-   "views": 0
+   "views": 1
   },
   "CHmKnZ_ALnM": {
    "likes": 0,
@@ -411,7 +411,7 @@
    "likes": 0,
    "published": "2026-11-08T14:29:09Z",
    "title": "Voices of Recovery \u2014 November 8, 2026 #Shorts",
-   "views": 3
+   "views": 4
   },
   "CYW1MU5jhDA": {
    "likes": 0,
@@ -467,17 +467,23 @@
    "title": "Voices of Recovery \u2014 August 19, 2026",
    "views": 4
   },
+  "Dhb8W8ETi_E": {
+   "likes": 0,
+   "published": "2026-11-27T06:12:52Z",
+   "title": "Voices of Recovery \u2014 November 27, 2026 #Shorts",
+   "views": 1
+  },
   "Do7j7UTo3dA": {
    "likes": 0,
    "published": "2026-11-20T16:23:59Z",
    "title": "Voces de Recuperaci\u00f3n \u2014 November 20, 2026",
-   "views": 0
+   "views": 3
   },
   "E1AICVetyMU": {
    "likes": 0,
    "published": "2026-11-18T16:36:37Z",
    "title": "Voices of Recovery \u2014 November 18, 2026 #Shorts",
-   "views": 0
+   "views": 3
   },
   "EA3TmBAfsxc": {
    "likes": 0,
@@ -485,11 +491,17 @@
    "title": "Voces de Recuperaci\u00f3n \u2014 August 8, 2026",
    "views": 0
   },
+  "EHunaW-ShMU": {
+   "likes": 0,
+   "published": "2026-11-29T06:08:09Z",
+   "title": "Voices of Recovery \u2014 November 29, 2026",
+   "views": 1
+  },
   "EQA8SL74H3s": {
    "likes": 0,
    "published": "2026-11-22T15:31:02Z",
    "title": "Voices of Recovery \u2014 November 22, 2026 #Shorts",
-   "views": 0
+   "views": 3
   },
   "ETEUZ-DGNM0": {
    "likes": 0,
@@ -507,6 +519,12 @@
    "likes": 0,
    "published": "2026-11-10T15:43:35Z",
    "title": "Voices of Recovery \u2014 November 10, 2026",
+   "views": 3
+  },
+  "F229sRej1hY": {
+   "likes": 0,
+   "published": "2026-11-25T06:09:13Z",
+   "title": "Voices of Recovery \u2014 November 25, 2026",
    "views": 3
   },
   "FMdeAo7Tyng": {
@@ -539,23 +557,17 @@
    "title": "Voces de Recuperaci\u00f3n \u2014 November 5, 2026",
    "views": 2
   },
+  "H0tzdsVvE28": {
+   "likes": 0,
+   "published": "2026-11-29T06:13:35Z",
+   "title": "Voces de Recuperaci\u00f3n \u2014 November 29, 2026",
+   "views": 0
+  },
   "HEwnHVOUF2o": {
    "likes": 0,
    "published": "2026-10-31T15:02:14Z",
    "title": "Voices of Recovery \u2014 October 31, 2026 #Shorts",
-   "views": 2
-  },
-  "HPc56SVmjVg": {
-   "likes": 0,
-   "published": "2026-07-29T11:20:50Z",
-   "title": "Voices of Recovery \u2014 July 29, 2026",
-   "views": 2
-  },
-  "HVob1DNeIXc": {
-   "likes": 0,
-   "published": "2026-07-27T12:21:54Z",
-   "title": "Voces de Recuperaci\u00f3n \u2014 July 27, 2026",
-   "views": 0
+   "views": 3
   },
   "HbsHf7S43O4": {
    "likes": 0,
@@ -587,6 +599,12 @@
    "title": "Voices of Recovery \u2014 October 19, 2026",
    "views": 5
   },
+  "IJThlBG2ld0": {
+   "likes": 0,
+   "published": "2026-11-27T06:15:49Z",
+   "title": "Voces de Recuperaci\u00f3n \u2014 November 27, 2026",
+   "views": 1
+  },
   "Ig2kf61i28A": {
    "likes": 0,
    "published": "2026-10-27T15:07:54Z",
@@ -604,6 +622,12 @@
    "published": "2026-08-10T10:16:26Z",
    "title": "Voces de Recuperaci\u00f3n \u2014 August 10, 2026",
    "views": 0
+  },
+  "JsBuJGLskMo": {
+   "likes": 0,
+   "published": "2026-11-28T06:10:37Z",
+   "title": "Voices of Recovery \u2014 November 28, 2026",
+   "views": 2
   },
   "KTKA63mpElg": {
    "likes": 0,
@@ -652,12 +676,6 @@
    "published": "2026-08-09T09:35:33Z",
    "title": "Voices of Recovery \u2014 August 9, 2026",
    "views": 4
-  },
-  "LVdgNPC4GQE": {
-   "likes": 0,
-   "published": "2026-07-29T11:25:05Z",
-   "title": "Voces de Recuperaci\u00f3n \u2014 July 29, 2026",
-   "views": 0
   },
   "MVUAGkoro1k": {
    "likes": 0,
@@ -711,7 +729,13 @@
    "likes": 0,
    "published": "2026-11-14T14:15:38Z",
    "title": "Voices of Recovery \u2014 November 14, 2026",
-   "views": 3
+   "views": 4
+  },
+  "Q7XWRa7argI": {
+   "likes": 0,
+   "published": "2026-11-23T19:20:00Z",
+   "title": "Voices of Recovery \u2014 November 23, 2026",
+   "views": 2
   },
   "QGqBiDjwg8Q": {
    "likes": 0,
@@ -736,6 +760,12 @@
    "published": "2026-08-29T14:09:45Z",
    "title": "Voices of Recovery \u2014 August 29, 2026",
    "views": 6
+  },
+  "R5h13pLx3J8": {
+   "likes": 0,
+   "published": "2026-11-26T06:10:53Z",
+   "title": "Voices of Recovery \u2014 November 26, 2026",
+   "views": 2
   },
   "RbKwdXUKQKU": {
    "likes": 0,
@@ -803,11 +833,23 @@
    "title": "Voces de Recuperaci\u00f3n \u2014 October 1, 2026",
    "views": 0
   },
+  "Tpa5rRsNtsM": {
+   "likes": 0,
+   "published": "2026-11-24T06:14:22Z",
+   "title": "Voces de Recuperaci\u00f3n \u2014 November 24, 2026",
+   "views": 2
+  },
   "TqUTDmZpegI": {
    "likes": 0,
    "published": "2026-10-31T15:04:52Z",
    "title": "Voces de Recuperaci\u00f3n \u2014 October 31, 2026",
    "views": 1
+  },
+  "U7g-UkABs8g": {
+   "likes": 0,
+   "published": "2026-11-27T06:08:55Z",
+   "title": "Voices of Recovery \u2014 November 27, 2026",
+   "views": 2
   },
   "V1r5DM89Dio": {
    "likes": 0,
@@ -825,12 +867,6 @@
    "likes": 0,
    "published": "2026-11-18T16:32:43Z",
    "title": "Voices of Recovery \u2014 November 18, 2026",
-   "views": 4
-  },
-  "VLQ1dDcHWgA": {
-   "likes": 0,
-   "published": "2026-08-01T10:40:34Z",
-   "title": "Voices of Recovery \u2014 August 1, 2026",
    "views": 4
   },
   "VdlJJxB0hX8": {
@@ -911,12 +947,6 @@
    "title": "Voces de Recuperaci\u00f3n \u2014 September 25, 2026",
    "views": 3
   },
-  "XOAtp7DRrck": {
-   "likes": 0,
-   "published": "2026-07-28T11:13:09Z",
-   "title": "Voices of Recovery \u2014 July 28, 2026",
-   "views": 0
-  },
   "XRXLWyCHxMk": {
    "likes": 0,
    "published": "2026-09-06T12:34:18Z",
@@ -995,11 +1025,11 @@
    "title": "Voices of Recovery \u2014 August 2, 2026",
    "views": 1
   },
-  "_ZDsAVsR2Ls": {
+  "_M3kfEPbnuA": {
    "likes": 0,
-   "published": "2026-07-27T12:18:36Z",
-   "title": "Voices of Recovery \u2014 July 27, 2026",
-   "views": 3
+   "published": "2026-11-23T19:25:09Z",
+   "title": "Voces de Recuperaci\u00f3n \u2014 November 23, 2026",
+   "views": 0
   },
   "_djYQe5LLmo": {
    "likes": 0,
@@ -1030,12 +1060,6 @@
    "published": "2026-09-02T13:16:21Z",
    "title": "Voces de Recuperaci\u00f3n \u2014 September 2, 2026",
    "views": 6
-  },
-  "aai-1VN0Vho": {
-   "likes": 0,
-   "published": "2026-07-26T10:40:58Z",
-   "title": "Voices of Recovery \u2014 July 26, 2026",
-   "views": 0
   },
   "ac2tRDbCGRU": {
    "likes": 0,
@@ -1137,7 +1161,7 @@
    "likes": 0,
    "published": "2026-11-21T15:29:08Z",
    "title": "Voices of Recovery \u2014 November 21, 2026",
-   "views": 3
+   "views": 4
   },
   "d78R_nWcX8w": {
    "likes": 0,
@@ -1162,12 +1186,6 @@
    "published": "2026-10-08T16:04:19Z",
    "title": "Voces de Recuperaci\u00f3n \u2014 October 8, 2026",
    "views": 11
-  },
-  "daBO-hG4QsM": {
-   "likes": 0,
-   "published": "2026-08-01T10:50:22Z",
-   "title": "Voces de Recuperaci\u00f3n \u2014 August 1, 2026",
-   "views": 2
   },
   "dd1J5Lrwnt4": {
    "likes": 0,
@@ -1221,7 +1239,7 @@
    "likes": 0,
    "published": "2026-11-12T16:09:05Z",
    "title": "Voices of Recovery \u2014 November 12, 2026 #Shorts",
-   "views": 0
+   "views": 1
   },
   "fLnXx7GnnGQ": {
    "likes": 0,
@@ -1287,7 +1305,7 @@
    "likes": 0,
    "published": "2026-11-16T17:07:43Z",
    "title": "Voices of Recovery \u2014 November 16, 2026",
-   "views": 11
+   "views": 12
   },
   "hl-5QRrN52s": {
    "likes": 0,
@@ -1325,6 +1343,18 @@
    "title": "Voices of Recovery \u2014 October 25, 2026 #Shorts",
    "views": 0
   },
+  "iXTq8Dg73lg": {
+   "likes": 0,
+   "published": "2026-11-25T06:17:06Z",
+   "title": "Voces de Recuperaci\u00f3n \u2014 November 25, 2026",
+   "views": 2
+  },
+  "iyIir8P-Sec": {
+   "likes": 0,
+   "published": "2026-11-24T06:11:48Z",
+   "title": "Voices of Recovery \u2014 November 24, 2026 #Shorts",
+   "views": 0
+  },
   "j42iFkYXNAg": {
    "likes": 0,
    "published": "2026-08-26T09:41:44Z",
@@ -1355,12 +1385,6 @@
    "title": "Voices of Recovery \u2014 September 26, 2026",
    "views": 5
   },
-  "lYBHNV7a1Hg": {
-   "likes": 0,
-   "published": "2026-07-28T11:16:01Z",
-   "title": "Voces de Recuperaci\u00f3n \u2014 July 28, 2026",
-   "views": 2
-  },
   "lnEySbtN_9w": {
    "likes": 0,
    "published": "2026-09-05T12:18:46Z",
@@ -1371,7 +1395,7 @@
    "likes": 0,
    "published": "2026-11-21T15:38:11Z",
    "title": "Voces de Recuperaci\u00f3n \u2014 November 21, 2026",
-   "views": 0
+   "views": 1
   },
   "lvSULP8AO-I": {
    "likes": 0,
@@ -1396,6 +1420,12 @@
    "published": "2026-08-03T12:18:23Z",
    "title": "Voices of Recovery \u2014 August 3, 2026",
    "views": 3
+  },
+  "mEOWAGc7Vvc": {
+   "likes": 0,
+   "published": "2026-11-28T06:17:37Z",
+   "title": "Voices of Recovery \u2014 November 28, 2026 #Shorts",
+   "views": 0
   },
   "mVD7X6ONuZc": {
    "likes": 0,
@@ -1427,11 +1457,17 @@
    "title": "Voces de Recuperaci\u00f3n \u2014 August 9, 2026",
    "views": 1
   },
+  "po5S1_l-1_o": {
+   "likes": 0,
+   "published": "2026-11-23T19:22:53Z",
+   "title": "Voices of Recovery \u2014 November 23, 2026 #Shorts",
+   "views": 0
+  },
   "poulAApeZkg": {
    "likes": 0,
    "published": "2026-11-17T17:03:56Z",
    "title": "Voices of Recovery \u2014 November 17, 2026 #Shorts",
-   "views": 0
+   "views": 1
   },
   "q2bTUcCWanY": {
    "likes": 0,
@@ -1449,7 +1485,7 @@
    "likes": 0,
    "published": "2026-11-17T17:07:52Z",
    "title": "Voces de Recuperaci\u00f3n \u2014 November 17, 2026",
-   "views": 2
+   "views": 4
   },
   "qWpt3TO8XRI": {
    "likes": 0,
@@ -1461,7 +1497,7 @@
    "likes": 0,
    "published": "2026-11-12T16:04:41Z",
    "title": "Voices of Recovery \u2014 November 12, 2026",
-   "views": 4
+   "views": 5
   },
   "qkeqeReYA3s": {
    "likes": 0,
@@ -1493,6 +1529,12 @@
    "title": "Voces de Recuperaci\u00f3n \u2014 September 9, 2026",
    "views": 4
   },
+  "s6cSLhChH_Y": {
+   "likes": 0,
+   "published": "2026-11-24T06:08:50Z",
+   "title": "Voices of Recovery \u2014 November 24, 2026",
+   "views": 2
+  },
   "sDhT0m1L0J0": {
    "likes": 0,
    "published": "2026-10-15T14:03:22Z",
@@ -1503,12 +1545,6 @@
    "likes": 0,
    "published": "2026-10-27T15:05:34Z",
    "title": "Voices of Recovery \u2014 October 27, 2026",
-   "views": 0
-  },
-  "t3JmxGoQfas": {
-   "likes": 0,
-   "published": "2026-07-26T10:43:23Z",
-   "title": "Voces de Recuperaci\u00f3n \u2014 July 26, 2026",
    "views": 0
   },
   "tCixYu0Naf4": {
@@ -1599,7 +1635,7 @@
    "likes": 0,
    "published": "2026-11-20T16:16:37Z",
    "title": "Voices of Recovery \u2014 November 20, 2026",
-   "views": 1
+   "views": 2
   },
   "wQBJxPbKcow": {
    "likes": 0,
@@ -1641,12 +1677,6 @@
    "likes": 0,
    "published": "2026-11-06T15:18:45Z",
    "title": "Voces de Recuperaci\u00f3n \u2014 November 6, 2026",
-   "views": 1
-  },
-  "yWslEW_OHtc": {
-   "likes": 0,
-   "published": "2026-07-31T11:27:55Z",
-   "title": "Voices of Recovery \u2014 July 31, 2026",
    "views": 1
   },
   "yXMBjQ_t4a4": {
@@ -1691,6 +1721,12 @@
    "title": "Voices of Recovery \u2014 November 4, 2026 #Shorts",
    "views": 6
   },
+  "zJ1PNohM4QM": {
+   "likes": 0,
+   "published": "2026-11-28T06:22:51Z",
+   "title": "Voces de Recuperaci\u00f3n \u2014 November 28, 2026",
+   "views": 0
+  },
   "zKilzISs5vw": {
    "likes": 0,
    "published": "2026-11-05T15:35:39Z",
@@ -1706,33 +1742,33 @@
  },
  "watch": {
   "isoofsaa": {
-   "channel_views": 46536,
+   "channel_views": 46939,
    "subscribers": 202,
-   "taken": "2026-11-22T21:25:05+00:00",
+   "taken": "2026-11-29T22:22:41+00:00",
    "videos": {
     "465kEuUTd2g": {
      "likes": 1,
      "published": "2026-10-31T06:35:47Z",
      "title": "Voices of Recovery \u2014 October 31, 2026",
-     "views": 16
+     "views": 17
     },
     "4ieJb0eJby0": {
      "likes": 0,
      "published": "2026-11-04T06:38:24Z",
      "title": "Voices of Recovery \u2014 November 4, 2026",
-     "views": 21
+     "views": 23
     },
     "5w-_mJujoS4": {
      "likes": 1,
      "published": "2026-11-11T06:38:30Z",
      "title": "Voices of Recovery \u2014 November 11, 2026",
-     "views": 26
+     "views": 28
     },
     "64gQ2c6otRo": {
      "likes": 1,
      "published": "2026-11-17T06:41:21Z",
      "title": "Voices of Recovery \u2014 November 17, 2026",
-     "views": 19
+     "views": 21
     },
     "6Z5HZoD_ajI": {
      "likes": 0,
@@ -1740,29 +1776,41 @@
      "title": "Voices of Recovery \u2014 November 15, 2026",
      "views": 14
     },
+    "98Wluj55rUM": {
+     "likes": 1,
+     "published": "2026-11-28T06:39:17Z",
+     "title": "Voices of Recovery \u2014 November 28, 2026",
+     "views": 9
+    },
     "9QUzPnahQa8": {
      "likes": 2,
      "published": "2026-11-20T06:42:57Z",
      "title": "Voices of Recovery \u2014 November 20, 2026",
-     "views": 8
+     "views": 10
     },
     "AkNXAW22E7U": {
      "likes": 0,
      "published": "2026-11-09T06:47:01Z",
      "title": "Voices of Recovery \u2014 November 9, 2026",
-     "views": 32
+     "views": 33
     },
     "G5OmobnTelA": {
-     "likes": 0,
+     "likes": 1,
      "published": "2026-11-22T06:39:22Z",
      "title": "Voices of Recovery \u2014 November 22, 2026",
-     "views": 6
+     "views": 18
     },
     "LMpwZw_sbXk": {
      "likes": 2,
      "published": "2026-11-07T06:34:25Z",
      "title": "Voices of Recovery \u2014 November 7, 2026",
-     "views": 27
+     "views": 28
+    },
+    "LkkOfpHdn8U": {
+     "likes": 1,
+     "published": "2026-11-27T06:41:48Z",
+     "title": "Voices of Recovery \u2014 November 27, 2026",
+     "views": 20
     },
     "MEvq5cG19VE": {
      "likes": 1,
@@ -1774,25 +1822,19 @@
      "likes": 0,
      "published": "2026-11-16T06:55:21Z",
      "title": "Voices of Recovery \u2014 November 16, 2026",
-     "views": 22
+     "views": 25
     },
     "N_rlNpb8BGo": {
      "likes": 0,
      "published": "2026-11-18T06:53:52Z",
      "title": "Voices of Recovery \u2014 November 18, 2026",
-     "views": 15
+     "views": 18
     },
     "ORsWqeEBZ4M": {
      "likes": 3,
      "published": "2026-10-26T07:08:43Z",
      "title": "Voices of Recovery \u2014 October 26, 2026",
-     "views": 32
-    },
-    "PJU-ShLDBGQ": {
-     "likes": 2,
-     "published": "2026-10-20T06:57:27Z",
-     "title": "Voices of Recovery \u2014 October 20, 2026",
-     "views": 26
+     "views": 37
     },
     "PbseAZaerdw": {
      "likes": 0,
@@ -1804,31 +1846,25 @@
      "likes": 1,
      "published": "2026-11-10T06:39:58Z",
      "title": "Voices of Recovery \u2014 November 10, 2026",
-     "views": 16
+     "views": 20
     },
     "TeGpPlGJOoA": {
      "likes": 0,
      "published": "2026-11-08T06:37:16Z",
      "title": "Voices of Recovery \u2014 November 8, 2026",
-     "views": 16
+     "views": 17
     },
     "UNYRTLOevaQ": {
      "likes": 2,
      "published": "2026-11-19T06:41:17Z",
      "title": "Voices of Recovery \u2014 November 19, 2026",
-     "views": 10
-    },
-    "VGFa6qSYdxc": {
-     "likes": 0,
-     "published": "2026-10-22T06:54:07Z",
-     "title": "Voices of Recovery \u2014 October 22, 2026",
-     "views": 25
+     "views": 14
     },
     "VNOwZDu1gdU": {
      "likes": 0,
      "published": "2026-11-01T06:36:46Z",
      "title": "Voices of Recovery \u2014 November 1, 2026",
-     "views": 35
+     "views": 39
     },
     "WDyokX2SfMI": {
      "likes": 0,
@@ -1840,7 +1876,7 @@
      "likes": 0,
      "published": "2026-10-29T06:42:35Z",
      "title": "Voices of Recovery \u2014 October 29, 2026",
-     "views": 17
+     "views": 18
     },
     "XUPbAKPU8D8": {
      "likes": 1,
@@ -1848,96 +1884,90 @@
      "title": "Voices of Recovery \u2014 November 3, 2026",
      "views": 22
     },
-    "XauOvTyX8io": {
-     "likes": 2,
-     "published": "2026-10-19T07:06:58Z",
-     "title": "Voices of Recovery \u2014 October 19, 2026",
-     "views": 24
-    },
-    "YY7DjwS-EFw": {
+    "Y5ftk49AWxc": {
      "likes": 0,
-     "published": "2026-10-21T06:55:07Z",
-     "title": "Voices of Recovery \u2014 October 21, 2026",
-     "views": 34
+     "published": "2026-11-25T06:43:29Z",
+     "title": "Voices of Recovery \u2014 November 25, 2026",
+     "views": 19
     },
-    "_ReTYchlw9s": {
+    "aog2xX2tTNY": {
      "likes": 2,
-     "published": "2026-10-25T06:50:56Z",
-     "title": "Voices of Recovery \u2014 October 25, 2026",
+     "published": "2026-11-23T06:52:16Z",
+     "title": "Voices of Recovery \u2014 November 23, 2026",
      "views": 18
-    },
-    "bK-64foB2-0": {
-     "likes": 3,
-     "published": "2026-10-23T06:54:18Z",
-     "title": "Voices of Recovery \u2014 October 23, 2026",
-     "views": 20
     },
     "feEO2qJFtb8": {
      "likes": 2,
      "published": "2026-11-12T06:39:23Z",
      "title": "Voices of Recovery \u2014 November 12, 2026",
-     "views": 28
+     "views": 29
     },
     "fhPg0E5P8KM": {
      "likes": 1,
      "published": "2026-11-14T06:36:43Z",
      "title": "Voices of Recovery \u2014 November 14, 2026",
-     "views": 20
+     "views": 22
     },
     "iYHJr5kCd44": {
      "likes": 1,
      "published": "2026-11-05T06:39:52Z",
      "title": "Voices of Recovery \u2014 November 5, 2026",
-     "views": 30
+     "views": 32
     },
     "jFSpdyoKCMw": {
      "likes": 2,
      "published": "2026-10-28T06:42:14Z",
      "title": "Voices of Recovery \u2014 October 28, 2026",
-     "views": 28
+     "views": 29
     },
     "jSzRZnvKF2k": {
      "likes": 1,
      "published": "2026-11-02T06:47:46Z",
      "title": "Voices of Recovery \u2014 November 2, 2026",
-     "views": 31
+     "views": 34
     },
     "lZMtzX8lRwk": {
      "likes": 2,
      "published": "2026-11-21T06:37:57Z",
      "title": "Voices of Recovery \u2014 November 21, 2026",
-     "views": 11
+     "views": 14
     },
-    "rIO5FA1Tmas": {
+    "rT_0kv2q69E": {
+     "likes": 0,
+     "published": "2026-11-24T06:42:21Z",
+     "title": "Voices of Recovery \u2014 November 24, 2026",
+     "views": 16
+    },
+    "sNBT0qF6RXg": {
+     "likes": 1,
+     "published": "2026-11-29T06:40:57Z",
+     "title": "Voices of Recovery \u2014 November 29, 2026",
+     "views": 9
+    },
+    "xQJvvOLTzVo": {
      "likes": 2,
-     "published": "2026-10-24T06:51:39Z",
-     "title": "Voices of Recovery \u2014 October 24, 2026",
-     "views": 34
+     "published": "2026-11-26T06:42:17Z",
+     "title": "Voices of Recovery \u2014 November 26, 2026",
+     "views": 7
     },
     "yqS6tXtcAFY": {
      "likes": 1,
      "published": "2026-11-13T06:40:29Z",
      "title": "Voices of Recovery \u2014 November 13, 2026",
-     "views": 13
+     "views": 16
     }
    }
   },
   "scisaa": {
-   "channel_views": 2398,
-   "subscribers": 7,
-   "taken": "2026-11-22T21:25:05+00:00",
+   "channel_views": 2573,
+   "subscribers": 8,
+   "taken": "2026-11-29T22:22:41+00:00",
    "videos": {
     "-i_BeuCLHK8": {
      "likes": 0,
      "published": "2026-11-12T16:09:00Z",
      "title": "Voices of Recovery \u2014 November 12, 2026 #Shorts",
-     "views": 3
-    },
-    "0w5XtvyoJ14": {
-     "likes": 0,
-     "published": "2026-10-19T16:14:52Z",
-     "title": "Voces de Recuperaci\u00f3n \u2014 19 de octubre de 2026 #Shorts",
-     "views": 2
+     "views": 4
     },
     "1z3vRJdcTjc": {
      "likes": 0,
@@ -1949,7 +1979,7 @@
      "likes": 0,
      "published": "2026-11-18T16:36:40Z",
      "title": "Voices of Recovery \u2014 November 18, 2026 #Shorts",
-     "views": 6
+     "views": 8
     },
     "2bwk42JunXs": {
      "likes": 1,
@@ -1967,7 +1997,7 @@
      "likes": 0,
      "published": "2026-11-01T14:26:40Z",
      "title": "Voices of Recovery \u2014 November 1, 2026 #Shorts",
-     "views": 5
+     "views": 6
     },
     "44hXPtoUxzw": {
      "likes": 1,
@@ -1979,13 +2009,13 @@
      "likes": 2,
      "published": "2026-11-10T15:49:50Z",
      "title": "Voices of Recovery \u2014 November 10, 2026 #Shorts",
-     "views": 578
+     "views": 579
     },
     "7pjwuEqXv28": {
      "likes": 0,
      "published": "2026-11-07T14:15:23Z",
      "title": "Voces de Recuperaci\u00f3n \u2014 7 de noviembre de 2026 #Shorts",
-     "views": 37
+     "views": 38
     },
     "7qczUjmG1Yo": {
      "likes": 0,
@@ -1999,12 +2029,6 @@
      "title": "Voces de Recuperaci\u00f3n \u2014 26 de octubre de 2026 #Shorts",
      "views": 5
     },
-    "9bey69iilWk": {
-     "likes": 0,
-     "published": "2026-10-20T14:16:23Z",
-     "title": "Voces de Recuperaci\u00f3n \u2014 20 de octubre de 2026 #Shorts",
-     "views": 10
-    },
     "9gw9TfpGodM": {
      "likes": 0,
      "published": "2026-11-02T17:17:17Z",
@@ -2015,37 +2039,31 @@
      "likes": 0,
      "published": "2026-10-30T15:37:21Z",
      "title": "Voices of Recovery \u2014 October 30, 2026 #Shorts",
-     "views": 4
+     "views": 6
     },
-    "C5T8KAD-79E": {
+    "Copb2waT1y0": {
      "likes": 0,
-     "published": "2026-10-25T13:45:07Z",
-     "title": "Voces de Recuperaci\u00f3n \u2014 25 de octubre de 2026 #Shorts",
-     "views": 4
+     "published": "2026-11-28T06:28:49Z",
+     "title": "Voces de Recuperaci\u00f3n \u2014 28 de noviembre de 2026 #Shorts",
+     "views": 13
     },
     "CutrhgrPFGQ": {
      "likes": 1,
      "published": "2026-11-11T23:48:19Z",
      "title": "Voices of Recovery \u2014 November 11, 2026 #Shorts",
-     "views": 14
-    },
-    "Dni4oWimX08": {
-     "likes": 0,
-     "published": "2026-10-23T14:06:47Z",
-     "title": "Voices of Recovery \u2014 October 23, 2026 #Shorts",
-     "views": 3
+     "views": 16
     },
     "F9iKwXfnowc": {
      "likes": 0,
      "published": "2026-11-21T15:34:12Z",
      "title": "Voices of Recovery \u2014 November 21, 2026 #Shorts",
-     "views": 2
+     "views": 5
     },
     "Fun7XNtZ56E": {
      "likes": 1,
      "published": "2026-11-13T15:36:27Z",
      "title": "Voices of Recovery \u2014 November 13, 2026 #Shorts",
-     "views": 12
+     "views": 14
     },
     "GfWBJf8pcRs": {
      "likes": 0,
@@ -2065,17 +2083,41 @@
      "title": "Voices of Recovery \u2014 November 6, 2026 #Shorts",
      "views": 5
     },
+    "HOvvNTpVWNE": {
+     "likes": 0,
+     "published": "2026-11-29T06:11:26Z",
+     "title": "Voices of Recovery \u2014 November 29, 2026 #Shorts",
+     "views": 0
+    },
+    "HS2QU_AM7wU": {
+     "likes": 0,
+     "published": "2026-11-25T06:13:37Z",
+     "title": "Voices of Recovery \u2014 November 25, 2026 #Shorts",
+     "views": 7
+    },
     "J19dDLYYf2U": {
      "likes": 0,
      "published": "2026-11-20T16:20:46Z",
      "title": "Voices of Recovery \u2014 November 20, 2026 #Shorts",
-     "views": 2
+     "views": 3
     },
     "JXweOErmvWI": {
      "likes": 0,
      "published": "2026-11-20T16:27:01Z",
      "title": "Voces de Recuperaci\u00f3n \u2014 20 de noviembre de 2026 #Shorts",
      "views": 10
+    },
+    "LAfvFxkvX7o": {
+     "likes": 0,
+     "published": "2026-11-24T06:17:01Z",
+     "title": "Voces de Recuperaci\u00f3n \u2014 24 de noviembre de 2026 #Shorts",
+     "views": 27
+    },
+    "LMz5Dd6CNWY": {
+     "likes": 1,
+     "published": "2026-11-28T06:17:48Z",
+     "title": "Voices of Recovery \u2014 November 28, 2026 #Shorts",
+     "views": 1
     },
     "Lh-XOgmZiTA": {
      "likes": 0,
@@ -2089,12 +2131,6 @@
      "title": "Voces de Recuperaci\u00f3n \u2014 31 de octubre de 2026 #Shorts",
      "views": 2
     },
-    "MsThOxvB5Jk": {
-     "likes": 0,
-     "published": "2026-10-23T14:13:45Z",
-     "title": "Voces de Recuperaci\u00f3n \u2014 23 de octubre de 2026 #Shorts",
-     "views": 1
-    },
     "NGtZWHRSxYI": {
      "likes": 1,
      "published": "2026-11-04T15:48:37Z",
@@ -2105,7 +2141,7 @@
      "likes": 0,
      "published": "2026-11-09T17:55:23Z",
      "title": "Voices of Recovery \u2014 November 9, 2026 #Shorts",
-     "views": 5
+     "views": 6
     },
     "Ow1hqPFSM0o": {
      "likes": 1,
@@ -2125,12 +2161,6 @@
      "title": "Voces de Recuperaci\u00f3n \u2014 2 de noviembre de 2026 #Shorts",
      "views": 0
     },
-    "QTUNYYiuJO4": {
-     "likes": 0,
-     "published": "2026-10-21T14:33:21Z",
-     "title": "Voices of Recovery \u2014 October 21, 2026 #Shorts",
-     "views": 15
-    },
     "QcENxriU4Sg": {
      "likes": 0,
      "published": "2026-11-03T15:22:38Z",
@@ -2141,7 +2171,7 @@
      "likes": 0,
      "published": "2026-11-22T15:37:56Z",
      "title": "Voces de Recuperaci\u00f3n \u2014 22 de noviembre de 2026 #Shorts",
-     "views": 6
+     "views": 9
     },
     "RvJYKYVnwdg": {
      "likes": 1,
@@ -2155,29 +2185,17 @@
      "title": "Voices of Recovery \u2014 November 7, 2026 #Shorts",
      "views": 10
     },
-    "Vz2Y66E4NY0": {
-     "likes": 1,
-     "published": "2026-10-19T16:10:27Z",
-     "title": "Voices of Recovery \u2014 October 19, 2026 #Shorts",
-     "views": 7
-    },
-    "YPIWcSk1mzw": {
+    "YGL9_lfqrLk": {
      "likes": 0,
-     "published": "2026-10-25T13:37:24Z",
-     "title": "Voices of Recovery \u2014 October 25, 2026 #Shorts",
-     "views": 4
+     "published": "2026-11-29T06:16:11Z",
+     "title": "Voces de Recuperaci\u00f3n \u2014 29 de noviembre de 2026 #Shorts",
+     "views": 3
     },
     "Yea7pfMLKaM": {
      "likes": 0,
      "published": "2026-11-19T16:54:41Z",
      "title": "Voces de Recuperaci\u00f3n \u2014 19 de noviembre de 2026 #Shorts",
      "views": 31
-    },
-    "ZssE2ZGey9c": {
-     "likes": 0,
-     "published": "2026-10-20T14:08:51Z",
-     "title": "Voices of Recovery \u2014 October 20, 2026 #Shorts",
-     "views": 7
     },
     "_AzwC5OhD-Q": {
      "likes": 0,
@@ -2189,7 +2207,13 @@
      "likes": 0,
      "published": "2026-11-22T15:31:04Z",
      "title": "Voices of Recovery \u2014 November 22, 2026 #Shorts",
-     "views": 2
+     "views": 4
+    },
+    "_Ji_56gL7X8": {
+     "likes": 0,
+     "published": "2026-11-25T06:20:40Z",
+     "title": "Voces de Recuperaci\u00f3n \u2014 25 de noviembre de 2026 #Shorts",
+     "views": 14
     },
     "bTVblRw1Jyg": {
      "likes": 0,
@@ -2203,11 +2227,23 @@
      "title": "Voices of Recovery \u2014 October 31, 2026 #Shorts",
      "views": 1
     },
+    "bePJ4zsxvB8": {
+     "likes": 0,
+     "published": "2026-11-24T06:11:52Z",
+     "title": "Voices of Recovery \u2014 November 24, 2026 #Shorts",
+     "views": 8
+    },
     "cGJwTga87Cs": {
      "likes": 0,
      "published": "2026-11-15T14:56:18Z",
      "title": "Voices of Recovery \u2014 November 15, 2026 #Shorts",
-     "views": 5
+     "views": 6
+    },
+    "csArDEUxUkQ": {
+     "likes": 1,
+     "published": "2026-11-27T06:19:14Z",
+     "title": "Voces de Recuperaci\u00f3n \u2014 27 de noviembre de 2026 #Shorts",
+     "views": 11
     },
     "d7EMckwrv6E": {
      "likes": 0,
@@ -2219,19 +2255,19 @@
      "likes": 0,
      "published": "2026-10-26T15:52:29Z",
      "title": "Voices of Recovery \u2014 October 26, 2026 #Shorts",
-     "views": 3
+     "views": 4
     },
     "gkj-3X-OMfc": {
      "likes": 15,
      "published": "2026-11-10T16:01:00Z",
      "title": "Voces de Recuperaci\u00f3n \u2014 10 de noviembre de 2026 #Shorts",
-     "views": 1038
+     "views": 1039
     },
     "gsNJIxCyO3Q": {
      "likes": 0,
      "published": "2026-11-04T15:57:54Z",
      "title": "Voces de Recuperaci\u00f3n \u2014 4 de noviembre de 2026 #Shorts",
-     "views": 2
+     "views": 3
     },
     "h-_5uxSW9EY": {
      "likes": 1,
@@ -2255,7 +2291,7 @@
      "likes": 0,
      "published": "2026-11-21T15:41:59Z",
      "title": "Voces de Recuperaci\u00f3n \u2014 21 de noviembre de 2026 #Shorts",
-     "views": 14
+     "views": 18
     },
     "jfYP1in_aHg": {
      "likes": 0,
@@ -2263,29 +2299,29 @@
      "title": "Voices of Recovery \u2014 October 28, 2026 #Shorts",
      "views": 4
     },
-    "khnNKtAcMFM": {
-     "likes": 0,
-     "published": "2026-10-24T14:42:19Z",
-     "title": "Voces de Recuperaci\u00f3n \u2014 24 de octubre de 2026 #Shorts",
-     "views": 2
-    },
-    "kpiuhEBB6c4": {
-     "likes": 0,
-     "published": "2026-10-24T14:32:28Z",
-     "title": "Voices of Recovery \u2014 October 24, 2026 #Shorts",
-     "views": 4
-    },
     "lXlZJ80j0lk": {
      "likes": 1,
      "published": "2026-11-06T15:22:11Z",
      "title": "Voces de Recuperaci\u00f3n \u2014 6 de noviembre de 2026 #Shorts",
-     "views": 71
+     "views": 73
     },
     "lkiex_q514M": {
      "likes": 1,
      "published": "2026-11-18T16:42:27Z",
      "title": "Voces de Recuperaci\u00f3n \u2014 18 de noviembre de 2026 #Shorts",
      "views": 23
+    },
+    "mQQRMxfst_Q": {
+     "likes": 0,
+     "published": "2026-11-26T06:17:59Z",
+     "title": "Voices of Recovery \u2014 November 26, 2026 #Shorts",
+     "views": 3
+    },
+    "nl8npc1Q-Ww": {
+     "likes": 0,
+     "published": "2026-11-27T06:13:02Z",
+     "title": "Voices of Recovery \u2014 November 27, 2026 #Shorts",
+     "views": 2
     },
     "no1rg22TRgs": {
      "likes": 0,
@@ -2315,13 +2351,19 @@
      "likes": 1,
      "published": "2026-11-15T15:01:47Z",
      "title": "Voces de Recuperaci\u00f3n \u2014 15 de noviembre de 2026 #Shorts",
-     "views": 37
+     "views": 38
     },
-    "sXHNAJBmQNU": {
+    "slP5QNrv0LA": {
+     "likes": 1,
+     "published": "2026-11-26T06:27:23Z",
+     "title": "Voces de Recuperaci\u00f3n \u2014 26 de noviembre de 2026 #Shorts",
+     "views": 9
+    },
+    "t6BFjISAF_Q": {
      "likes": 0,
-     "published": "2026-10-22T14:30:44Z",
-     "title": "Voces de Recuperaci\u00f3n \u2014 22 de octubre de 2026 #Shorts",
-     "views": 2
+     "published": "2026-11-23T19:27:17Z",
+     "title": "Voces de Recuperaci\u00f3n \u2014 23 de noviembre de 2026 #Shorts",
+     "views": 22
     },
     "tDvapJX12Wk": {
      "likes": 0,
@@ -2334,6 +2376,12 @@
      "published": "2026-11-13T15:45:57Z",
      "title": "Voces de Recuperaci\u00f3n \u2014 13 de noviembre de 2026 #Shorts",
      "views": 76
+    },
+    "xgUfJUD_LPw": {
+     "likes": 0,
+     "published": "2026-11-23T19:22:53Z",
+     "title": "Voices of Recovery \u2014 November 23, 2026 #Shorts",
+     "views": 3
     },
     "zt5TengqlwQ": {
      "likes": 0,
