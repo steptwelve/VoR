@@ -43,6 +43,10 @@ W, H = 1080, 1920
 FPS = 25
 MAX_SECONDS = 179.0  # YouTube Shorts limit is 3:00; keep a margin
 NARRATION_DELAY = 0.3  # seconds of silence before the voice starts
+# The VoR-branded Short (posted to X) points viewers at a channel that's still
+# posting: @SCISAA once StepTwelve uploads are retired (STEPTWELVE_YOUTUBE=off).
+SUBSCRIBE_HANDLE = ("@SCISAA" if os.environ.get("STEPTWELVE_YOUTUBE") == "off"
+                    else "@StepTwelveSAA")
 # Bluesky rejects videos over 100 MB. Busy backgrounds (waterfalls, rain,
 # grass) can push a CRF-only encode far past that, so the final encode gets
 # a bitrate ceiling sized to each Short's length. CRF still sets quality;
@@ -178,16 +182,28 @@ def wrap(draw, text, f, max_w):
 
 
 def pick_voice():
+    """Normally reads the voice build-video.sh just picked (never advances).
+    With ADVANCE_VOICE=1 (long videos not built, e.g. STEPTWELVE_YOUTUBE=off)
+    the Short advances the rotation itself, exactly as build-video.sh would."""
     if os.environ.get("VOICE"):
         return os.environ["VOICE"]
     voices = ES_VOICES if LANG == "es" else EN_VOICES
-    idx = 0
-    state = DAILY_DIR / ".vor-state.json"
-    if state.exists():
+    advance = os.environ.get("ADVANCE_VOICE") == "1"
+    state_file = DAILY_DIR / ".vor-state.json"
+    state = {}
+    if state_file.exists():
         try:
-            idx = int(json.loads(state.read_text()).get("last_voice_idx", 0))
-        except (ValueError, json.JSONDecodeError):
-            idx = 0
+            state = json.loads(state_file.read_text())
+        except json.JSONDecodeError:
+            state = {}
+    try:
+        idx = int(state.get("last_voice_idx", -1 if advance else 0))
+    except ValueError:
+        idx = -1 if advance else 0
+    if advance:
+        idx = (idx + 1) % len(voices)
+        state["last_voice_idx"] = idx          # last_video_idx left untouched
+        state_file.write_text(json.dumps(state, indent=2))
     return voices[idx % len(voices)]
 
 
@@ -302,15 +318,17 @@ def render_endcard(path, brand="vor"):
                  'y ayudar a otros a recuperarse de la adicción o dependencia sexual."')
         attr = cfg["photo_credit"] + "Video: Pexels.com  |  Narración: Microsoft Azure TTS"
         if brand == "scisaa":
-            cta = "Reuniones de SAA en el Sur de California:"
-            url = "scisaa.org"
-            meet = "En todo el mundo: saa-recovery.org"
-            sub_lines = ["Suscríbete a nuestro boletín:", "scisaa.org/subscribe"]
+            # Most Spanish viewers are outside the US (Mexico, South America),
+            # so lead with the ISO's worldwide finder (Spanish/online filters).
+            cta = "Encuentra una reunión en español:"
+            url = "saa-meetings.org"
+            meet = "En el Sur de California: scisaa.org"
+            sub_lines = ["Suscríbete: @SCISAA"]
         else:
             cta = "Para saber más sobre SAA, visita:"
             url = "saa-recovery.org"
             meet = "Encuentra una reunión: saa-meetings.org"
-            sub_lines = ["Suscríbete: @StepTwelveSAA"]
+            sub_lines = [f"Suscríbete: {SUBSCRIBE_HANDLE}"]
     else:
         quote = ('"A fellowship of individuals who share their experience, strength, '
                  'and hope with each other so they may overcome their sexual addiction '
@@ -325,7 +343,7 @@ def render_endcard(path, brand="vor"):
             cta = "To learn more about SAA, visit:"
             url = "saa-recovery.org"
             meet = "Find a meeting: saa-meetings.org"
-            sub_lines = ["Subscribe: @StepTwelveSAA"]
+            sub_lines = [f"Subscribe: {SUBSCRIBE_HANDLE}"]
 
     qf = font(40)
     probe = ImageDraw.Draw(bg)

@@ -33,9 +33,14 @@ DAILY_DIR = Path(__file__).resolve().parent
 TOKEN_FILE = DAILY_DIR / "youtube_token.json"
 SNAPSHOT = DAILY_DIR / "stats" / "youtube-snapshot.json"
 LOOKBACK_DAYS = 120          # videos older than this rarely move; skip them
+# PRIMARY_HANDLE (env): report on this channel's public stats instead of the
+# token's own channel (@StepTwelveSAA). Set to "scisaa" once StepTwelve uploads
+# are retired; the workflow does this when STEPTWELVE_YOUTUBE=off.
+PRIMARY_HANDLE = os.environ.get("PRIMARY_HANDLE", "").lstrip("@")
 WATCH = {"scisaa": "SCISAA", "isoofsaa": "ISO"}   # handle -> label (public stats)
+WATCH.pop(PRIMARY_HANDLE, None)
 WATCH_LOOKBACK_DAYS = 35     # recent videos only, to keep the snapshot small
-BSKY_HANDLE = "ocisaa.org"
+BSKY_HANDLE = "scisaa.org" if PRIMARY_HANDLE == "scisaa" else "ocisaa.org"
 DRY_RUN = "--dry-run" in sys.argv
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
           "https://www.googleapis.com/auth/youtube.force-ssl",
@@ -173,11 +178,14 @@ def advanced_links_status(videos):
 
 def summarize(now, prev):
     pv = (prev or {}).get("videos", {})
-    groups = {"shorts": [0, 0], "english": [0, 0], "spanish": [0, 0]}  # [views gained, count]
+    groups = {"shorts": [0, 0], "shorts_es": [0, 0], "english": [0, 0], "spanish": [0, 0]}  # [views gained, count]
     best = None
     for vid, v in now["videos"].items():
         gained = v["views"] - pv.get(vid, {}).get("views", 0)
-        g = groups[kind(v["title"])]
+        k = kind(v["title"])
+        if k == "shorts" and v["title"].startswith("Voces"):
+            k = "shorts_es"
+        g = groups[k]
         g[0] += gained
         g[1] += 1
         if best is None or gained > best[0]:
@@ -185,9 +193,17 @@ def summarize(now, prev):
 
     since = (datetime.fromisoformat(prev["taken"]).strftime("%b %-d")
              if prev else "first run")
-    lines = [f"Week since {since}" if prev else "First report (totals so far)"]
-    labels = {"shorts": "Shorts", "english": "English videos", "spanish": "Spanish videos"}
-    for k in ("shorts", "english", "spanish"):
+    if prev and prev.get("baseline"):
+        lines = ["First report for this channel (totals so far)"]
+    else:
+        lines = [f"Week since {since}" if prev else "First report (totals so far)"]
+    labels = {"shorts": "Shorts", "shorts_es": "Spanish Shorts",
+              "english": "English videos", "spanish": "Spanish videos"}
+    if groups["shorts_es"][1]:
+        labels["shorts"] = "English Shorts"
+    if now.get("primary"):
+        lines[0] = f"@{now['primary']} — " + lines[0]
+    for k in ("shorts", "shorts_es", "english", "spanish"):
         gained, n = groups[k]
         if n:
             lines.append(f"{labels[k]}: +{gained} views ({n} video{'s' if n != 1 else ''})")
@@ -199,7 +215,9 @@ def summarize(now, prev):
         lines.append(f"Bluesky followers: {bf}" +
                      (f" ({bf - bf_prev:+d})" if bf_prev is not None else ""))
     adv, adv_prev = now.get("advanced_links"), (prev or {}).get("advanced_links")
-    if adv is True and adv_prev is not True:
+    if now.get("primary"):
+        pass   # advanced-features check only applies to our own long videos
+    elif adv is True and adv_prev is not True:
         lines.append("✅ Advanced features ON: description links are now clickable")
     elif adv is True:
         lines.append("Advanced features: on")
@@ -225,7 +243,14 @@ def pushover(title, msg):
 def main():
     prev = json.loads(SNAPSHOT.read_text()) if SNAPSHOT.exists() else None
     yt = youtube()
-    now = fetch(yt)
+    now = fetch(yt, handle=PRIMARY_HANDLE or None)
+    now["primary"] = PRIMARY_HANDLE or None
+    if prev is not None and prev.get("primary") != now["primary"]:
+        # Switched channels: last week's numbers are a different channel's.
+        # Report this week as a fresh baseline but keep the watched-channel
+        # history (summarize_watched reads prev["watch"]).
+        prev = {"watch": prev.get("watch", {}), "taken": prev.get("taken"),
+                "baseline": True}
     now["watch"] = fetch_watched(yt)
     now["bluesky_followers"] = bluesky_followers()
     now["advanced_links"] = advanced_links_status(now["videos"])

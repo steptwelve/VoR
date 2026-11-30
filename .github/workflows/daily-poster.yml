@@ -331,8 +331,10 @@ jobs:
 
       # STEPTWELVE_YOUTUBE (repo variable): set to 'off' to stop uploading to the
       # @StepTwelveSAA channel (English video, Spanish video, English Short).
-      # Videos and Shorts are still built — the SCISAA Shorts reuse their TTS
-      # audio — and SCISAA uploads/Bluesky are unaffected. Unset = upload as before.
+      # 'off' also skips the long English/Spanish video builds (nothing uploads
+      # them); the Short builds then make their own narration and advance the
+      # voice rotation (ADVANCE_VOICE=1). SCISAA uploads/Bluesky are unaffected.
+      # Unset = build and upload as before.
       # ── Step 2: Download background video from Pexels ────────────────────────
       - name: Download background video from Pexels
         id: background
@@ -406,7 +408,7 @@ jobs:
       # ── Step 4: Build and upload English video to YouTube ────────────────────
       - name: Build English video
         id: build_en
-        if: vars.ENABLE_VIDEO == 'true' && steps.background.outcome == 'success'
+        if: vars.ENABLE_VIDEO == 'true' && vars.STEPTWELVE_YOUTUBE != 'off' && steps.background.outcome == 'success'
         continue-on-error: true
         run: |
           chmod +x build-video.sh
@@ -454,6 +456,8 @@ jobs:
           BACKGROUND_VIDEO=/tmp/background.mp4 python build_short.py $MMDD $YEAR
         env:
           SHORT_BRANDS: ${{ vars.ENABLE_SCISAA == 'true' && 'vor,scisaa' || 'vor' }}
+          STEPTWELVE_YOUTUBE: ${{ vars.STEPTWELVE_YOUTUBE }}
+          ADVANCE_VOICE: ${{ vars.STEPTWELVE_YOUTUBE == 'off' && '1' || '' }}
 
       - name: Upload English Short to YouTube
         id: upload_short_en
@@ -572,7 +576,7 @@ jobs:
 
       - name: Build Spanish video
         id: build_es
-        if: vars.ENABLE_VIDEO == 'true' && vars.ENABLE_SPANISH == 'true' && steps.translate_es.outcome == 'success'
+        if: vars.ENABLE_VIDEO == 'true' && vars.ENABLE_SPANISH == 'true' && vars.STEPTWELVE_YOUTUBE != 'off' && steps.translate_es.outcome == 'success'
         continue-on-error: true
         run: |
           chmod +x build-video.sh
@@ -613,6 +617,8 @@ jobs:
         env:
           VOR_LANG: es
           SHORT_BRANDS: scisaa
+          STEPTWELVE_YOUTUBE: ${{ vars.STEPTWELVE_YOUTUBE }}
+          ADVANCE_VOICE: ${{ vars.STEPTWELVE_YOUTUBE == 'off' && '1' || '' }}
         run: |
           rm -f /tmp/short_warning.txt
           BACKGROUND_VIDEO=/tmp/background.mp4 python build_short.py $(date +'%m-%d') $(date +'%Y')

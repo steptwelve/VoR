@@ -145,9 +145,9 @@ Meditación Diaria de Voces de Recuperación para el {fecha}, compartida por el 
 
 Voces de Recuperación es un lector diario publicado por Adictos Sexuales Anónimos® (ASA).
 
+🤝 Reuniones en español y en línea, en todo el mundo: https://www.saa-meetings.org/meetings
 📍 Reuniones en el Sur de California: {SCISAA_URL}
 🌐 SAA en todo el mundo: https://saa-recovery.org
-🤝 Encuentra una reunión: https://saa-meetings.org
 
 El contenido de este canal no ha sido aprobado por la ISO de SAA, Inc., y puede no reflejar sus opiniones ni sus políticas.
 
