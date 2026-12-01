@@ -2,7 +2,12 @@ name: Daily Meditation Poster
 
 # ─────────────────────────────────────────────────────────────────────────────
 # VoR Daily Meditation — GitHub Actions Workflow
-# Version: 2026-11-23.22
+# Version: 2026-12-01.23
+#
+# Changes in .23 (2026-12-01):
+# - Both checkouts use 'ref: main'. Without it a run queued behind another
+#   checked out the commit from when it was triggered, so it could miss the
+#   new .posted file and post everything again.
 #
 # Changes in .22 (2026-11-23):
 # - Primary trigger is now lsm: its crontab calls the workflow_dispatch API
@@ -220,6 +225,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           sparse-checkout: meditations
       - id: chk
         run: |
@@ -243,6 +249,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
+          ref: main
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 0
 
